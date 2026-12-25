@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey there, I'm DaveyHernandez173 🎯
 
-<!--
-**DaveyHernandez173/DaveyHernandez173** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. CS student.
 
-Here are some ideas to get you started:
+**Daily drivers:** Julia, Zig, Scala, Go & Docker, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off the clock
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Right now
+
+- 📚 Learning R and Python
+- 🔨 Building a bot for personal use
+- 🧪 Exploring testing
+
+### Spoken languages
+
+- Learning Catalan & Korean
+
+_Thanks for reading — feel free to look around._
